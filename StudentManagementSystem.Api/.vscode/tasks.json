@@ -1,0 +1,18 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Add Teachers Migration",
+			"type": "shell",
+			"command": "dotnet",
+			"args": [
+				"ef",
+				"migrations",
+				"add",
+				"AddTeachersTable"
+			],
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}

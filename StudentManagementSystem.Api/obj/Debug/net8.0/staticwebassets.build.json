@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "mpaLXSRpu9J1M11CirVsVSIZOw1soVgFNcy8EYcwQKg=",
+  "Source": "StudentManagementSystem.Api",
+  "BasePath": "_content/StudentManagementSystem.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
